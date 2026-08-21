@@ -1,0 +1,21 @@
+# Project TODO
+
+- [x] Build the shared blueprint-inspired travel-tech shell and responsive top navigation
+- [x] Build the landing page with exact model statistics and project overview
+- [x] Build the price predictor form with complete validation and error states
+- [x] Add the tRPC prediction procedure that spawns the Python pipeline directly
+- [x] Package the existing Python ML artifacts and prediction script for backend use
+- [x] Build the feature importance page with individual and grouped charts
+- [x] Build the EDA insights page with interactive Phase 3 charts and caveats
+- [x] Build the model explanation page with workflow and limitations
+- [x] Add client-side API loading, prediction result, confidence context, and graceful failures
+- [x] Add custom Dockerfile with Node and Python 3.12 runtime dependencies
+- [x] Add Vitest coverage for prediction validation and backend procedure behavior
+- [x] Run typecheck, tests, build, and responsive visual verification
+- [x] Save final project checkpoint before delivery
+- [x] Fix exact landing-page metric labels to show MAE INR 14,034 and R² 0.71
+- [x] Add field-level predictor validation, calendar/date conflict checks, and Source/Destination conflict handling
+- [x] Add defensible MAE-based confidence context without inventing a confidence interval
+- [x] Re-run verification and create the required final checkpoint
+- [x] Add Departure_Year client-side range validation with an inline field message
+- [x] Map backend validation failures to relevant predictor fields
